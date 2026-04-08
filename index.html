@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Layout Exercise</title>
+    <style>
+        body {
+            font-family: serif;
+            padding: 50px;
+            background-color: #f0f0f0;
+        }
+
+        /* The main white card */
+        .container {
+            background: white;
+            padding: 30px;
+            max-width: 800px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            line-height: 1.6;
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        /* Styling for the floating box on the right */
+        .floating-box {
+            float: right;
+            width: 200px;
+            height: 250px;
+            border: 4px solid #8cb300; /* Green border */
+            margin-left: 20px;
+            padding: 10px;
+            overflow: auto; /* Enables the scrollbar */
+            background-color: white;
+        }
+
+        /* Styling for the highlighted inline-blocks */
+        .highlight {
+            display: inline-block;
+            background-color: yellow;
+            border: 2px solid blue;
+            padding: 2px 5px;
+            line-height: 1; /* Keeps the box from pushing lines too far apart */
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="floating-box">
+            A float div with overflow auto. A float div with overflow auto. 
+            A float div with overflow auto. A float div with overflow auto.
+            A float div with overflow auto. A float div with overflow auto.
+            A float div with overflow auto. A float div with overflow auto.
+        </div>
+
+        <p>
+            (Just long sentence.) Let me not to the marriage of true minds Admit impediments. 
+            <span class="highlight">Love</span> is not love Which alters when it alteration finds, 
+            Or bends with the remover to remove: O, no! it is an ever-fix'ed mark, 
+            That looks on tempests and is never shaken; It is the star to every wand'ring bark, 
+            Whose worth's unknown, although his heighth be taken. 
+            <span class="highlight">Love's</span> not Time's fool, though rosy lips and cheeks 
+            Within his bending sickle's compass come; 
+            <span class="highlight">Love</span> alters not with his brief hours and weeks, 
+            But bears it out even to the edge of doom. If this be error and upon me proved, 
+            I never writ, nor no man ever loved.
+        </p>
+    </div>
+
+</body>
+</html>
